@@ -19,7 +19,8 @@ link this community to international efforts in humans and other species.
 
 ### design_01
 ### What elements do you believe are most essential for inclusion in such a movie stimulus (e.g., conspecific individuals, faces, bodies, social and non-social, interactions, vocalizations, other sounds...)?
-```text
+
+~~~text
 Variety to be more naturalistic
 faces, objects, complex visual stimuli
 
@@ -57,11 +58,10 @@ Mainly N/A, in addition to the above, retinotopic mapping localizer.
 
 N/A
 I am considering about this topic.
-
+~~~
 
 ### design_02
 ### How would you order these elements based on priority?
-```
 
 ```text
 Conspecific, viewing social interactions
