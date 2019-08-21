@@ -19,7 +19,7 @@ link this community to international efforts in humans and other species.
 
 ### design_01
 ### What elements do you believe are most essential for inclusion in such a movie stimulus (e.g., conspecific individuals, faces, bodies, social and non-social, interactions, vocalizations, other sounds...)?
-```sh
+```
 Variety to be more naturalistic
 faces, objects, complex visual stimuli
 
