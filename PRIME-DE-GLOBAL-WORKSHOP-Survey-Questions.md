@@ -2,7 +2,7 @@
 ## 1. What elements do you believe are most essential for inclusion in such a movie stimulus (e.g., conspecific individuals, faces, bodies, social and non-social, interactions, vocalizations, other sounds...)?
 ## 2. How would you order these elements based on priority?
 
-# [Link-name2](#TestLei) How would you order these elements based on priority?
+# [2. How would you order these elements based on priority?](#How would you order these elements based on priority) 
 
 Variety to be more naturalistic
 
