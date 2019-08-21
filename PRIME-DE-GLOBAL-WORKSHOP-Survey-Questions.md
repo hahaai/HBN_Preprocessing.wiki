@@ -143,7 +143,8 @@ NHP HCP pipeline (https://github.com/Washington-University/NHPPipelines)  Connec
 I am considering about this topic.
 ```
 
-### data_02 What hacks were required to make these packages work for NHP data?
+### data_02 
+### What hacks were required to make these packages work for NHP data?
 
 ```sh
 Additional pre-processing, still figuring this out
