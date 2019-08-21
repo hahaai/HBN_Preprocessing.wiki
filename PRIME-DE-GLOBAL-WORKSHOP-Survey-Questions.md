@@ -2,8 +2,7 @@
 ## 1. What elements do you believe are most essential for inclusion in such a movie stimulus (e.g., conspecific individuals, faces, bodies, social and non-social, interactions, vocalizations, other sounds...)?
 ## 2. How would you order these elements based on priority?
 
-# Header1
-[Link-name2](#TestLei) should work now. It'll be in the next gem release.
+# [Link-name2](#TestLei) How would you order these elements based on priority?
 
 Variety to be more naturalistic
 
@@ -30,6 +29,7 @@ N/A Our brains come in jars... no paradigms possible Our brains come in jars. po
 3 kinds of paradigm inside: event-related ; simple block design & Resting State - at least 2 types of stimulation: visual (retinotopy for instance) and auditory (tonotopy for example). - use same anesthetic if under sedation
 N/A I have a number of videos that could be of use for this type of localizer from Russ and Leopold 2015. However to expand on those videos, which were not designed as a localizer per se, I would place a greater focus on fluctuations in faces, body parts, colors, and motion. Additionally, I would try to integrate vocalizations and other auditory components better. All of this is going to depend on the length of the video as well, with my original movies face patches were best localized with at least 15 minutes of data, though with a more targeted movie it probably could be done in 8-10. Mainly N/A, in addition to the above, retinotopic mapping localizer.
 N/A I am considering about this topic.
-# TestLei
+
+# How would you order these elements based on priority?
 
 How about now
