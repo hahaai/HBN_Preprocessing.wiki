@@ -11,6 +11,11 @@ link this community to international efforts in humans and other species.
 * [1. What elements do you believe are most essential for inclusion in such a movie stimulus (e.g., conspecific individuals, faces, bodies, social and non-social, interactions, vocalizations, other sounds...)?](#design_01)
 * [2. How would you order these elements based on priority?](#design_02)
 
+## Data Standards, Quality Assessments and Analytic Softwares
+* [1. What software package(s) do you use for data analysis?](#data_01)
+* [2. How would you order these elements based on priority?](#data_02)
+
+
 
 ### design_01
 ### What elements do you believe are most essential for inclusion in such a movie stimulus (e.g., conspecific individuals, faces, bodies, social and non-social, interactions, vocalizations, other sounds...)?
@@ -95,4 +100,45 @@ N/A
 Would be helpful if localizer included monkey faces, objects, and perhaps bodies.
 N/A
 N.A.
+```
+### data_01
+### What software package(s) do you use for data analysis?
+``` sh
+FreeSurfer, SPM
+FSL, python, matlab, ANTs, FreeSurfer, TrackVis
+FSL, ANTS, AFNI, nipy, nipype
+NiPype  Ants  FSL  NLM  BrainVisa
+spm   fmri stats   matlab   fsl
+1a. For surface and volume analysis:   ANTS, Freesurfer cross and longitudinal pipeline, Connectome Workbench, CARET, AFNI and CIVET.    1b. For solve the problems of surface and volume analysis software's:        ANTS, Connectome Workbench, mrtrix, CARET, ITKsnap, FSL, mrtrix and BEAST  
+N/A
+I am pondering about this topic for my data analysis.
+AFNI, ANTs, FreeSurfer, FSL, Workbench
+a) We use for surface and volume analysis the next:   ANTS, Freesurfer cross and longitudinal pipeline, Connectome Workbench, CARET, AFNI and CIVET.    b) For solving the problems of surface and volume analysis softwares:     ANTS, Connectome Workbench, mrtrix, CARET, ITKsnap, FSL, mrtrix and BEAST     
+FSL, FreeSurfer
+FSL, FreeSurfer, ANTs, SPM
+
+SPM
+fsl, afni
+afni  nipype  freesurfer  FSL
+SPM
+ANTS, AFNI, FSL, DTITK. 
+custom built software with bits from SPM, SPL, Freesurfer, Caret
+FSl  SPM  Matlab  R studio
+AFNI/SUMA
+Freesurfer, FSL, JIP, AFNI
+FSL  Matlab   Brain Visa
+Matlab, SPM, R, AFNI, FSL
+
+FMRIB Software Library, Statistical Parametric Mapping, DTI Studio, DSI Studio, and TrackVis
+FSL, Freesurfer, ANTS, AFNI, Nilearn, Nipype, CBS tools, Slicer3D, ITK Snap, Segmentator, StereotaxicRAMON, volume, meshgeometry, MeshSurgery, ape, phytools, phylip, rphylopars
+nilearn, nipype, CBStools, afni, ants, freesurfer,FSL, slicer3D, ITKsnap, segmentator, strereotaxic ramon, volume, meshgeometry,meshsurgery,ape,phytools,phylip,rphylopars,
+spm  fsl  jip  freesurfer  ANTS  workbench (and caret)  + ad hoc scripts for quality assessment
+ANTS, FSL, SPM, JIP, nilearn, freesurfer, in-house implementations, etc.
+AFNI, FSL, custom code (*Please note this applies to rodents - feel free to scrap this from the answer pool if not applicable*)
+We use a combination of multiple software packages for data analysis, with a majority of our preprocessing steps being run with AFNI, after trial and error with multiple packages.  Currently, we are using the nipype python package to run select programs from ANTs, AFNI, and FSL. In addition to this homemade pipeline, we are working on moving our preprocessing pipeline to C-PAC for a more compact package.   After preprocessing, we tend to use MATLAB and AFNI for specific data analyses based on the given project. 
+Custom MATLAB code in combination with the NeuroElf (http://neuroelf.net/)  BrainVoyager (mainly for visualization)  Hauke Kolster's offline SENSE reconstruction and alignment (only experimental pilot use so far)  with JIP (http://www.nmr.mgh.harvard.edu/~jbm/jip/)  Plan to combine the MATLAB based NeuroElf pipeline with FSL FLIRT/FNIRT co-registration and TopUp for distortion correction.  Planner for implant planning and ephys/microstim/inactivation site reconstructions (https://www.tsaolab.caltech.edu/planner/).
+SPM, FSL, AntS, AtlasBrex, CMTK
+AFNI  NMT (NIMH Macaque Template) scripts   ANTs (and its tissue segmentation tool Atropos)  CIVET (macaque version)  
+NHP HCP pipeline (https://github.com/Washington-University/NHPPipelines)  Connectome Workbench  FSL  FreeSurfer  
+I am considering about this topic.
 ```
