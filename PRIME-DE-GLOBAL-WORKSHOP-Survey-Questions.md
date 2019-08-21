@@ -5,7 +5,7 @@
 Table of Contents
 =================
 
-* [1. What elements do you believe are most essential for inclusion in such a movie stimulus (e.g., conspecific individuals, faces, bodies, social and non-social, interactions, vocalizations, other sounds...)?](#design_01)
+* [1. What elements do you believe are most essential for inclusion in such a movie stimulus (e.g., conspecific individuals, faces, bodies, social and non-social, interactions, vocalizations, other sounds...)?](#What elements do you believe are most essential for inclusion in such a movie stimulus (e.g., conspecific individuals, faces, bodies, social and non-social, interactions, vocalizations, other sounds...)?)
 * [Opening files](#opening-files)
 * [Changing directory](#changing-directory)
 * [Searching file contents](#searching-file-contents)
@@ -56,7 +56,7 @@ Table of Contents
 
 
 
-### design_01
+### What elements do you believe are most essential for inclusion in such a movie stimulus (e.g., conspecific individuals, faces, bodies, social and non-social, interactions, vocalizations, other sounds...)?
 
 ```sh
 # Use fd and fzf to get the args to a command.
